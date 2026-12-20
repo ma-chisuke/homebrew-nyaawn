@@ -11,3 +11,5 @@ nyaawn install
 The [README of nyaawn](https://github.com/ma-chisuke/nyaawn#install) says how to upgrade and how to uninstall.
 
 The formula is a copy of `nyaawn.rb` from the latest release of nyaawn. Report problems in the [issues of nyaawn](https://github.com/ma-chisuke/nyaawn/issues).
+
+The tap is under the [MIT license](LICENSE).
